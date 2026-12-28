@@ -1,0 +1,16 @@
+.quti{
+    width: 500px;
+    background-color: aqua;
+    padding: 50px;
+}
+.quti form{
+    display: flex;
+    flex-direction: column;
+}
+.quti form input{
+    margin:  10px 0 ;
+}
+.quti form button{
+    padding: 6px 0;
+    margin: 10px 0;
+}
